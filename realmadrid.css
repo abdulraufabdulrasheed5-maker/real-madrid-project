@@ -14,12 +14,24 @@ body{
     padding: 20px 40px;
     position: sticky;
     width: 100%;
-    z-index: 1000;
     font-weight: bolder;
     border: 2px solid;
     border-radius: 10px;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055 );
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     color: white;
+    box-sizing: border-box;
+}
+@keyframes gradientShift {
+  0%{
+    background-position: 0% 50%;}
+  50%{
+    background-position: 100% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
 }
 .links{
     list-style: none;
@@ -39,18 +51,24 @@ body{
     margin-right: 40px;
 }
 .links li a:hover{
-    color: goldenrod;
+    color:  burlywood;
     transform: translateY(-2px);
 }
-@media(max-width: 600px) {
+@media(max-width: 650px) {
     .nav{
         flex-direction: column;
+        margin: auto;
+        width: 100%;
     }
     .links li a:hover{
-      color: goldenrod;
+      color: burlywood;
       border: 2px transparent;
       border-radius: 10px;
       padding: 5px;
+    }
+    body{
+      margin: 0;
+      width: 100%;
     }
 }
 .hero {
@@ -61,7 +79,9 @@ body{
   margin-top: 20px;
   min-height: 500px;
   padding: 2rem;
-  background: linear-gradient(135deg, #1A1A2E, #00529f);
+  background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0, #a68a64, #D9CAB3, #73937E, #367055);
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
   color: #fff;
 }
 
@@ -79,8 +99,8 @@ body{
 }
 
 .btn {
-  background: #fff;
-  color: #4B2E83;
+  background: #367055;
+  color: white;
   padding: 0.8rem 1.5rem;
   border-radius: 30px;
   text-decoration: none;
@@ -89,7 +109,7 @@ body{
 }
 
 .btn:hover {
-  background: midnightblue;
+  background: burlywood;
   color: #fff;
 }
 .about {
@@ -103,7 +123,7 @@ body{
 .about h2 {
   font-size: 2.5rem;
   margin-bottom: 1rem;
-  color: #4B2E83;
+  color: #367055;
 }
 
 .about p {
@@ -170,19 +190,21 @@ body{
 .footer{
   border: 2px solid white;
   border-radius: 10px;
-  background: linear-gradient(135deg, #1A1A2E, #00529f);
+  background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055 );
+  background-size: 600% 600%;
+  animation: gradientShift 15s ease infinite;
 }
 .footerlinks li a{
   text-decoration: none;
-  color: midnightblue;
+  color: #367055;
   font-weight: 700;
-  border: 2px solid midnightblue;
+  border: 2px solid #367055;
   padding: 10px;
   border-radius: 30px;
   margin-bottom: 20px;
 }
 .footerlinks li a:hover{
-  background: midnightblue;
+  background: #367055;
   color: white;
   border: 2px transparent;
   padding: 10px;
@@ -212,8 +234,9 @@ body{
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: #367055;
   margin-top: 20px;
+  font-size: x-large;
 }
 .footer-socials {
   display: flex;
@@ -230,10 +253,10 @@ flex-direction: row;
 }
 .footer-socials li a{
   text-decoration: none;
-  color: white;
+  color: #367055;
 }
 .footer-socials a:hover {
-  color: goldenrod;
+  color: burlywood;
 }
 .footer-bottom {
   text-align: center;

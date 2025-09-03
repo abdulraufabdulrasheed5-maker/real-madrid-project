@@ -20,7 +20,9 @@ html{
     font-weight: bolder;
     border: 2px solid;
     border-radius: 10px;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055 );
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     color: white;
 }
 .links{
@@ -41,7 +43,7 @@ html{
     margin-right: 40px;
 }
 .links li a:hover{
-    color: goldenrod;
+    color: burlywood;
     transform: translateY(-2px);
 }
 .hero{
@@ -50,11 +52,11 @@ html{
     padding: 20px;
     border: 2px solid white;
     border-radius: 10px;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055 );
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     width: auto;
     height: 550px;
-    background-size: cover;
-    background-repeat: no-repeat;
 }
 .hero h1{
     display: flex;
@@ -75,7 +77,7 @@ html{
 .hero-btn{
     display:flex;
     justify-content: center;
-    color: midnightblue;
+    color: #367055;
     text-decoration: none;
     padding: 0.6rem 1.5rem;
     border: 2px transparent;
@@ -88,7 +90,7 @@ html{
     margin-top: 20px;
 }
 .hero-btn:hover{
-    background-color: midnightblue;
+    background-color: burlywood;
     color: white;
     transition: 0.3s;
 }
@@ -120,7 +122,9 @@ html{
 }
 footer{
     border: 2px solid white;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg,#367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055 );
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     padding: 20px 40px;
     border-radius: 10px;
 }
@@ -128,7 +132,8 @@ footer{
     display: flex;
     justify-content: center;
     margin-bottom: 15px;
-    color: white;
+    color: #367055;
+    font-size: x-large;
     font-weight: bolder;
 }
 .footer-socials {
@@ -147,7 +152,7 @@ footer{
     color: white;
 }
 .footer-socials li a:hover{
-    color: rosybrown;
+    color: burlywood;
 }
 .footer-bottom{
     display: flex;
@@ -165,14 +170,36 @@ footer{
         display: grid;
         grid-template-columns: auto auto;
         margin-right: 40px;
-        gap: 20px;
+        gap: 30px;
+        border: 2px transparent;
+        border-radius: 10px;
     }
+    .lgd p{
+    display: flex;
+    flex-wrap: wrap;
+    word-wrap: break-word;
 }
+.card{
+    width: 200px;
+}
+}
+
 @media(max-width:800px){
     .lgd{
         display: grid;
         grid-template-columns: auto auto;
-        margin-left: 50px;
+        justify-content: center;
+        margin-left: 30px;
     }
+}
+@keyframes gradientShift {
+  0%{
+    background-position: 0% 50%;}
+  50%{
+    background-position: 100% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
 }
     

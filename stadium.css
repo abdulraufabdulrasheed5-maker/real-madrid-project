@@ -20,7 +20,9 @@ html{
     font-weight: bolder;
     border: 2px solid;
     border-radius: 10px;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     color: white;
 }
 .links{
@@ -41,17 +43,21 @@ html{
     margin-right: 40px;
 }
 .links li a:hover{
-    color: goldenrod;
+    color: burlywood;
     transform: translateY(-2px);
 }
 .hero{
     margin-top: 20px;
     margin-bottom: 40px;
     padding: 10px;
-    border: 2px solid white;
+    border: 2px solid white;;
     border-radius: 10px;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     height: 550px;
+    width: 100%;
+    z-index: 1000;
 }
 .hero h1{
     display: flex;
@@ -76,7 +82,8 @@ html{
     text-decoration: none;
     padding: 0.6rem 1.5rem;
     border: 2px transparent;
-    background-color: white;
+    background-color: #367055;
+    color: white;
     width: 200px;
     margin: auto;
     font-weight: 600;
@@ -85,7 +92,7 @@ html{
     margin-top: 20px;
 }
 .hero-btn:hover{
-    background-color: midnightblue;
+    background-color: burlywood;
     color: white;
     transition: 0.3s;
 }
@@ -97,7 +104,9 @@ html{
 section{
     border-radius: 5px;
     box-shadow: 0 0 10px rgba(69, 15, 218, 0.1);
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     margin-bottom: 20px;
     color: white;
     margin-left: 20px;
@@ -124,7 +133,9 @@ section{
 }
 footer{
     border: 2px solid white;
-    background: linear-gradient(135deg, #1A1A2E, #00529f);
+    background: linear-gradient(135deg, #367055, #BFC0C0, #367055, #BFC0C0,#a68a64, #D9CAB3, #73937E, #367055);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
     padding: 20px 40px;
     border-radius: 10px;
 }
@@ -132,8 +143,9 @@ footer{
     display: flex;
     justify-content: center;
     margin-bottom: 15px;
-    color: white;
+    color: #367055;
     font-weight: bolder;
+    font-size: x-large;
 }
 .footer-socials {
     display: flex;
@@ -151,7 +163,7 @@ footer{
     color: white;
 }
 .footer-socials li a:hover{
-    color: rosybrown;
+    color: burlywood;
 }
 .footer-bottom{
     display: flex;
@@ -164,4 +176,14 @@ footer{
     .nav{
         flex-direction: column;
     }
+}
+@keyframes gradientShift {
+  0%{
+    background-position: 0% 50%;}
+  50%{
+    background-position: 100% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
 }
